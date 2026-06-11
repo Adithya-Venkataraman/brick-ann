@@ -1,0 +1,21 @@
+# model files (large binary files)
+model.pth
+scaler.pkl
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# environment
+venv/
+
+# data files
+*.csv
+*.json
+data/
+
+# IDE
+.idea/
+config.bat
+node_modules
